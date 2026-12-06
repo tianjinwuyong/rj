@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoHome Automation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">EcoHome</a>
+            <nav class="nav">
+                <a href="#features" class="nav__link">Features</a>
+                <a href="#how-it-works" class="nav__link">How It Works</a>
+                <a href="#benefits" class="nav__link">Benefits</a>
+                <a href="#contact" class="nav__link">Contact</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-toggle__icon">🌙</span>
+            </button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Smart Living, Simplified</h1>
+                    <p class="hero__subtitle">Take control of your home with intelligent automation that learns your habits and saves you money.</p>
+                    <div class="hero__cta">
+                        <a href="#get-started" class="btn btn--primary">Get Started Free</a>
+                        <a href="#demo" class="btn btn--secondary">Watch Demo</a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__device-mockup">
+                        <div class="device-screen">
+                            <div class="device-screen__top">
+                                <span class="dot dot--red"></span>
+                                <span class="dot dot--yellow"></span>
+                                <span class="dot dot--green"></span>
+                            </div>
+                            <div class="device-screen__content">
+                                <div class="device-screen__header">Living Room</div>
+                                <div class="device-screen__elements">
+                                    <div class="element element--light"></div>
+                                    <div class="element element--thermostat"></div>
+                                    <div class="element element--lock"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floating-element floating--light"></div>
+                        <div class="floating-element floating--thermostat"></div>
+                        <div class="floating-element floating--speaker"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="container">
+                <h2 class="section-title">Powerful Features</h2>
+                <div class="features__grid">
+                    <div class="feature-card">
+                        <div class="feature-card__icon">⚡</div>
+                        <h3 class="feature-card__title">Energy Management</h3>
+                        <p class="feature-card__description">Automate lighting, heating, and appliances to reduce energy consumption by up to 40%.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">🔒</div>
+                        <h3 class="feature-card__title">Enhanced Security</h3>
+                        <p class="feature-card__description">Smart locks, motion sensors, and cameras that adapt to your schedule and alert you to anomalies.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">🗣️</div>
+                        <h3 class="feature-card__title">Voice Control</h3>
+                        <p class="feature-card__description">Seamlessly integrate with Alexa, Google Assistant, and Siri for hands-free home control.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">📊</div>
+                        <h3 class="feature-card__title">Smart Insights</h3>
+                        <p class="feature-card__description">Get detailed reports on energy usage, security events, and home activity patterns.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works" id="how-it-works">
+            <div class="container">
+                <h2 class="section-title">How It Works</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step__number">1</div>
+                        <h3 class="step__title">Install Hub</h3>
+                        <p class="step__description">Plug in the central hub and connect your devices through our intuitive app.</p>
+                    </div>
+                    <div class="step step--separator">
+                        <div class="step__number">2</div>
+                        <h3 class="step__title">Connect Devices</h3>
+                        <p class="step__description">Add lights, thermostats, cameras, and more in minutes with simple pairing.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">3</div>
+                        <h3 class="step__title">Automate & Control</h3>
+                        <p class="step__description">Create schedules, scenes, and rules that make your home work for you.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits" id="benefits">
+            <div class="container">
+                <div class="benefits__content">
+                    <h2 class="section-title">Why Choose EcoHome?</h2>
+                    <div class="benefits__grid">
+                        <div class="benefit-item">
+                            <h3 class="benefit-item__title">Save Money</h3>
+                            <p class="benefit-item__description">Reduce utility bills with intelligent energy optimization.</p>
+                        </div>
+                        <div class="benefit-item">
+                            <h3 class="benefit-item__title">Easy Setup</h3>
+                            <p class="benefit-item__description">Get started in under 30 minutes with our guided installation.</p>
+                        </div>
+                        <div class="benefit-item">
+                            <h3 class="benefit-item__title">Works Everywhere</h3>
+                            <p class="benefit-item__description">Compatible with all major smart home brands and protocols.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="benefits__quote">
+                    <blockquote class="testimonial">
+                        <p class="testimonial__text">“EcoHome transformed our home into an intelligent, responsive space. We've cut our energy bills by 35% and never worry about security.”</p>
+                        <cite class="testimonial__author">— Sarah & Michael T., San Francisco</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section" id="get-started">
+            <div class="container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Ready to Smarten Your Home?</h2>
+                    <p class="cta__subtitle">Join thousands of homeowners who've already made the switch.</p>
+                    <form class="signup-form" id="signupForm">
+                        <div class="form-group">
+                            <input type="email" class="form-input" id="email" placeholder="Enter your email" required>
+                            <button type="submit" class="btn btn--primary">Start Free Trial</button>
+                        </div>
+                        <p class="form-note">No credit card required. Free for up to 5 devices.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__brand">
+                <h3 class="footer__logo">EcoHome</h3>
+                <p class="footer__copyright">© 2024 EcoHome. All rights reserved.</p>
+            </div>
+            <div class="footer__links">
+                <a href="#features" class="footer__link">Features</a>
+                <a href="#how-it-works" class="footer__link">How It Works</a>
+                <a href="#contact" class="footer__link">Contact</a>
+                <a href="#privacy" class="footer__link">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
